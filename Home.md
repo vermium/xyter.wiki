@@ -1,4 +1,4 @@
-# **Xyter** - a multi-purpose bot
+**Xyter** - a multi-purpose bot
 
 We recommend running our instance of the bot. [Invite it here!](https://discord.com/api/oauth2/authorize?client_id=949998000401436673&permissions=8&scope=bot%20applications.commands)
 
